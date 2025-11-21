@@ -1,5 +1,5 @@
 import axios from 'axios'
-const serverURL='https://myportfoliobakcnd-6.onrender.com'
+const serverURL='https://portfolio-backend-6-xulp.onrender.com'
 const token=localStorage.getItem('TOKEN')
 const config = {
     headers: { Authorization: `${token}` }
